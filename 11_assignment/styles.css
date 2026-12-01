@@ -1,0 +1,74 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f4f4f9;
+    color: #222;
+    font-family: Arial, sans-serif;
+}
+
+#todo-app {
+    width: 440px;
+    max-width: 100%;
+    margin: 52px auto 16px;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgb(0 0 0 / 12%);
+}
+
+h1 {
+    margin: 16px 0 20px;
+    padding: 8px;
+    border-radius: 5px;
+    background-color: #087dcc;
+    color: #fff;
+    font-size: 24px;
+    text-align: center;
+}
+
+.task-entry {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.task-entry input {
+    min-width: 0;
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px 0 0 5px;
+    font-size: 14px;
+}
+
+.task-entry button {
+    padding: 10px 20px;
+    border: 0;
+    border-radius: 0 5px 5px 0;
+    background-color: #087dcc;
+    color: #fff;
+    font-size: 14px;
+}
+
+.task-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.task-list li {
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #d1e4e8;
+    border-radius: 5px;
+    background-color: #dceff3;
+    font-size: 16px;
+    text-align: center;
+}
+
+.task-list .completed {
+    background-color: #a8d18d;
+    text-decoration: line-through;
+}

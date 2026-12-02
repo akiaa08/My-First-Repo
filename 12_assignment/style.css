@@ -1,0 +1,178 @@
+/*
+AUTHOR: JERIMIE C. CASUGAY
+12-02-2026 
+This took 6 hours to complete.
+*/
+body {
+    margin: 0;
+    background-color: #212529;
+    color: #f8f9fa;
+    font-family: Arial, sans-serif;
+}
+
+.site-header {
+    padding: 10px 6%;
+    background-color: #652ff4;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 39%;
+    min-width: 0;
+}
+
+.brand {
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    margin-right: 14px;
+    text-decoration: none;
+}
+
+.brand img {
+    display: block;
+    width: 32px;
+    height: auto;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.nav-links a {
+    margin-right: 10px;
+    color: #e7dcff;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.site-search {
+    width: 22%;
+    margin-right: 39%;
+}
+
+.site-search input {
+    width: 100%;
+    padding: 6px 8px;
+    border: 1px solid #a68aff;
+    border-radius: 6px;
+    background-color: #602be5;
+    color: #fff;
+    font-size: 14px;
+}
+
+.site-search input::placeholder {
+    color: #dfd2ff;
+}
+
+.hero {
+    padding: 55px 20px 70px;
+    text-align: center;
+}
+
+.bootstrap-logo {
+    display: block;
+    width: 120px;
+    height: auto;
+    margin: 30px auto 32px;
+}
+
+h1 {
+    max-width: 1000px;
+    margin: 0 auto 20px;
+    font-size: 44px;
+    line-height: 1.05;
+}
+
+.hero-copy {
+    max-width: 780px;
+    margin: 0 auto 28px;
+    color: #adb5bd;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+}
+
+.install-command {
+    margin-right: 20px;
+    padding: 18px 22px;
+    border: 1px solid #45494d;
+    border-radius: 10px;
+    background-color: #303438;
+    color: #e9ecef;
+    font-size: 16px;
+}
+
+.primary-link {
+    padding: 18px 30px;
+    border-radius: 10px;
+    background-color: #652ff4;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.release-links {
+    margin: 24px 0 0;
+    color: #adb5bd;
+    font-size: 14px;
+}
+
+.release-links span {
+    margin: 0 8px;
+}
+
+.release-links a {
+    color: #6c757d;
+}
+
+.getting-started {
+    padding: 10px 20px 80px;
+    text-align: center;
+}
+
+.code-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 28px;
+    border-radius: 20px;
+    background-color: #302748;
+    color: #8b4dff;
+    font-size: 32px;
+    line-height: 80px;
+}
+
+h2 {
+    margin: 0 0 22px;
+    font-size: 44px;
+}
+
+.getting-started p {
+    max-width: 760px;
+    margin: 0 auto 24px;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.installation-link {
+    color: #6ea8fe;
+    font-size: 18px;
+    font-weight: bold;
+}

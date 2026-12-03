@@ -199,3 +199,55 @@ body {
     content: "\203A";
     font-size: 28px;
 }
+
+.reasons {
+    width: 80%;
+    margin: 6px auto 0;
+    padding-bottom: 28px;
+}
+
+.reasons > h2 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    line-height: 18px;
+}
+
+.reasons ul {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.reasons li {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    min-height: 188px;
+    padding: 18px 11px 12px;
+    border-radius: 12px;
+    background: linear-gradient(149deg, #292b52, #21101f);
+}
+
+.reasons img {
+    width: 56px;
+    height: 56px;
+    margin-top: auto;
+    align-self: flex-end;
+    object-fit: contain;
+}
+
+.reasons h3 {
+    margin: 0 0 10px;
+    font-size: 16px;
+    line-height: 18px;
+}
+
+.reasons p {
+    margin: 0;
+    color: #d4d4dd;
+    font-size: 12px;
+    line-height: 14px;
+}

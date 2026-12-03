@@ -5,27 +5,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Netflix</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <header class="site-header">
-        <a class="brand" href="#">
-            <img src="netflix_image_asset/netflix-icon.png" alt="Netflix text icon">
-        </a>
-
-        <nav class="header-actions">
-            <label>
-                Language
-                <select>
-                    <option>English</option>
-                </select>
-            </label>
-            <a class="sign-in" href="#">Sign In</a>
-        </nav>
-    </header>
-
     <main>
         <section class="hero">
+            <header class="site-header">
+                <a href="#">
+                    <img src="netflix_image_asset/netflix-icon.png" alt="Netflix text icon">
+                </a>
+
+                <nav>
+                    <label>
+                        Language
+                        <select>
+                            <option>English</option>
+                        </select>
+                    </label>
+                    <a class="sign-in" href="#">Sign In</a>
+                </nav>
+            </header>
+
             <h1>Unlimited movies, TV<br>shows, and more</h1>
             <p class="hero-price">Starts at ₱149. Cancel anytime.</p>
             <p class="membership-prompt">
@@ -38,6 +39,7 @@
                 </label>
                 <button type="button">Get Started <span>›</span></button>
             </form>
+            <hr>
         </section>
 
         <section class="trending">

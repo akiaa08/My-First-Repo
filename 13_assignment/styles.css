@@ -1,3 +1,8 @@
+/*
+AUTHOR: JERIMIE C. CASUGAY
+12-04-2026 
+This took 7 hours to complete.
+*/
 body {
     max-width: 2100px;
     margin: 0 auto;
@@ -267,7 +272,7 @@ body {
     padding-bottom: 28px;
 }
 
-.reasons > h2 {
+.reasons>h2 {
     margin: 50px 0 25px;
     font-size: 29px;
     line-height: 18px;

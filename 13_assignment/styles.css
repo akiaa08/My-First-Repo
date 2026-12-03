@@ -251,3 +251,39 @@ body {
     font-size: 12px;
     line-height: 14px;
 }
+
+.frequently-asked-questions {
+    width: 80%;
+    margin: 20px auto 0;
+    padding-bottom: 52px;
+}
+
+.frequently-asked-questions > h2 {
+    margin: 0 0 10px;
+    font-size: 16px;
+    line-height: 18px;
+}
+
+.frequently-asked-questions ul {
+    display: grid;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.frequently-asked-questions li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    height: 56px;
+    padding: 0 16px;
+    background-color: #2d2d2d;
+    font-size: 16px;
+}
+
+.frequently-asked-questions li > span:last-child {
+    font-size: 28px;
+    line-height: 1;
+}

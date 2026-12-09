@@ -1,0 +1,192 @@
+<!--
+AUTHOR: JERIMIE C. CASUGAY
+12-10-2026 
+This took 6 hours to complete.
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A static recreation of the Stack Overflow homepage for a web design assignment.">
+    <title>Stack Overflow - Where Developers Learn, Share, &amp; Build Careers</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="top-header">
+        <a class="brand" href="#" aria-label="Stack Overflow home">
+            <img src="stack-overflow-assets/icons/stack-overflow-logo.svg" alt="Stack Overflow">
+        </a>
+        <nav class="top-links" aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#overflow-ai">OverflowAI</a>
+        </nav>
+        <form class="search" action="#" method="get">
+            <svg class="search-icon" aria-hidden="true" focusable="false" viewBox="0 0 20 20">
+                <path d="m18 16.5-5.14-5.18h-.35a7 7 0 1 0-1.19 1.19v.35L16.5 18zM12 7A5 5 0 1 1 2 7a5 5 0 0 1 10 0" />
+            </svg>
+            <input id="site-search" type="search" placeholder="Search...">
+        </form>
+        <div class="account-links">
+            <a class="button button-outline" href="#">Log in</a>
+            <a class="button button-blue" href="#">Sign up</a>
+        </div>
+    </header>
+
+    <div class="page-layout">
+        <aside class="community-navigation">
+            <nav aria-label="Community navigation">
+                <div class="primary-links">
+                    <a class="navigation-link" href="#" aria-current="page">
+                        <img src="stack-overflow-assets/icons/home.png" alt="An icon for the home page">
+                        <span>Home</span>
+                    </a>
+                    <a class="navigation-link" href="#">
+                        <img src="stack-overflow-assets/icons/questions.png" alt="An icon for the questions page">
+                        <span>Questions</span>
+                    </a>
+                    <a class="navigation-link" href="#">
+                        <img src="stack-overflow-assets/icons/tags.png" alt="An icon for the tags page">
+                        <span>Tags</span>
+                    </a>
+                </div>
+
+                <div class="community-links">
+                    <a class="navigation-link" href="#">
+                        <img src="stack-overflow-assets/icons/users.png" alt="An icon for the users page">
+                        <span>Users</span>
+                    </a>
+                    <a class="navigation-link" href="#">
+                        <img src="stack-overflow-assets/icons/companies.png" alt="An icon for the companies page">
+                        <span>Companies</span>
+                    </a>
+                </div>
+
+                <p class="section-heading">LABS</p>
+                <a class="navigation-link" href="#">
+                    <img src="stack-overflow-assets/icons/discussions.png" alt="An icon for the discussions page">
+                    <span>Discussions</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main>
+            <section class="hero" id="about">
+                <div class="hero-copy">
+                    <h1>Every <span>developer</span> has a<br>tab open to Stack Overflow.</h1>
+                    <p>
+                        For over 15 years we've been the Q&amp;A platform of choice that<br>
+                        millions of people visit every month to ask questions, learn, and share<br>
+                        technical knowledge.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button button-blue" href="#">Sign up</a>
+                        <a class="text-link" href="#">Visit the community</a>
+                    </div>
+                </div>
+                <img class="hero-art" src="stack-overflow-assets/illo-home-hero.png"
+                    alt="An image for the hero section of the Stack Overflow homepage">
+            </section>
+
+            <section class="services" id="products">
+                <h2>Services for companies of all shapes &amp; sizes</h2>
+
+                <article class="team-card">
+                    <div class="team-details">
+                        <h3 class="product-title">
+                            <a class="product-logo" href="#">
+                                <img src="stack-overflow-assets/icons/stack-overflow-teams.png"
+                                    alt="An image for the Stack Overflow for Teams">
+                            </a>
+                        </h3>
+                        <p>Where developers and technologists share private knowledge with coworkers.</p>
+                        <div class="card-actions">
+                            <a class="button button-blue" href="#">Explore Teams</a>
+                            <a class="text-link" href="#">Try for free</a>
+                        </div>
+                    </div>
+                    <img class="teams-preview" src="stack-overflow-assets/home-teams.png"
+                        alt="An image of the Stack Overflow for Teams dashboard preview">
+                </article>
+
+                <article class="ai-card" id="overflow-ai">
+                    <div class="ai-details">
+                        <h3 class="product-title">
+                            <a class="product-logo" href="#">
+                                <img src="stack-overflow-assets/icons/stack-overflow-ai.png"
+                                    alt="An image for the Stack Overflow OverflowAI">
+                            </a>
+                        </h3>
+                        <p>
+                            Now available! A suite of GenAI tools for Stack Overflow for Teams
+                            that helps connect employees to knowledge faster.
+                        </p>
+                        <a class="button button-orange" href="#">
+                            Supercharge your Team <span aria-hidden="true">&gt;</span>
+                        </a>
+                    </div>
+                    <img class="ai-preview" src="stack-overflow-assets/home-overflowai.png"
+                        alt="An image of the OverflowAI search and collaboration tools">
+                </article>
+
+                <div class="business-grid">
+                    <article class="business-card">
+                        <h3 class="product-title">
+                            <a class="product-logo" href="#">
+                                <img src="stack-overflow-assets/icons/stack-overflow-advertising.png"
+                                    alt="An image for the Stack Overflow Advertising">
+                            </a>
+                        </h3>
+                        <p>Reach the world's largest audience of developers and technologists.</p>
+                        <div class="card-actions">
+                            <a class="button button-blue" href="#">Advertising solutions</a>
+                            <a class="text-link" href="#">Build your employer brand</a>
+                        </div>
+                    </article>
+
+                    <article class="business-card">
+                        <h3 class="product-title">
+                            <a class="product-logo" href="#">
+                                <img src="stack-overflow-assets/icons/stack-overflow-api.png"
+                                    alt="An image for the Stack Overflow API">
+                            </a>
+                        </h3>
+                        <p>
+                            A subscription-based API service that provides continuous access
+                            to Stack Overflow's public dataset to train and fine-tune large
+                            language models.
+                        </p>
+                        <a class="button button-blue" href="#">API solutions for business</a>
+                    </article>
+                </div>
+            </section>
+
+            <section class="careers">
+                <h2>Work here</h2>
+                <article class="career-card">
+                    <div class="career-details">
+                        <h3 class="product-title">
+                            <a class="product-logo" href="#">
+                                <img src="stack-overflow-assets/icons/stack-overflow-logo.svg"
+                                    alt="An image for the Stack Overflow logo">
+                            </a>
+                        </h3>
+                        <p>
+                            Join our mission to help empower the world to develop technology
+                            through collective knowledge.
+                        </p>
+                        <a class="button button-blue" href="#">Careers at Stack Overflow</a>
+                    </div>
+                    <img class="career-art" src="stack-overflow-assets/illo-home-careers.png"
+                        alt="An image for the careers section of the Stack Overflow homepage">
+                </article>
+            </section>
+        </main>
+    </div>
+
+</body>
+
+</html>

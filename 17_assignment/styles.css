@@ -1,0 +1,789 @@
+/*
+AUTHOR: JERIMIE C. CASUGAY
+12-11-2026 
+This took 3 hours to complete.
+*/
+:root {
+    --action-color: #e50914;
+}
+
+body {
+    max-width: 2100px;
+    margin: 0 auto;
+    background-color: #000;
+    color: #fff;
+    font-family: "Netflix Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.site-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    width: 85.5%;
+    margin: 0 auto;
+    padding: 24px 0 0;
+}
+
+.site-header img {
+    display: block;
+    width: clamp(106px, calc(59px + 9.55vw), 240px);
+    height: clamp(28px, calc(18px + 1.27vw), 42px);
+    margin-left: 1px;
+    object-fit: cover;
+}
+
+.site-header nav {
+    display: flex;
+    align-items: center;
+}
+
+.site-header label,
+.site-footer label {
+    position: relative;
+    font-size: 0;
+}
+
+.site-header label {
+    margin-right: 15px;
+}
+
+.site-header .language-icon,
+.site-footer .language-icon {
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    width: 16px;
+    height: 16px;
+    transform: translateY(-50%);
+    fill: #fff;
+    pointer-events: none;
+}
+
+.site-header select {
+    box-sizing: border-box;
+    width: 133px;
+    padding: 7px 16px 7px 34px;
+    font-size: 18px;
+}
+
+.site-header select,
+.site-footer select,
+.trending-filters select {
+    appearance: none;
+    height: 40px;
+    border: 1px solid #777;
+    border-radius: 4px;
+    background-color: #111;
+    color: #fff;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath fill='%23fff' d='M0 0h10L5 6z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    background-size: 10px 6px;
+}
+
+.sign-in,
+.membership-form button {
+    border-radius: 4px;
+    background-color: var(--action-color);
+    color: #fff;
+    font-weight: bold;
+}
+
+.sign-in {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 82px;
+    height: 40px;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.hero {
+    position: relative;
+    overflow-x: clip;
+    height: 911px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.8)), url("netflix_image_asset/background.jpg");
+    background-position: center top;
+    background-size: cover;
+    text-align: center;
+}
+
+.hero h1 {
+    margin: 203px auto 22px;
+    font-size: 70px;
+    font-weight: 900;
+}
+
+.hero-price {
+    margin: 0 0 39px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.membership-prompt {
+    margin: 0;
+}
+
+.hero .membership-prompt {
+    margin-bottom: 23px;
+}
+
+.hero .membership-prompt,
+.closing-signup .membership-prompt {
+    font-size: 20px;
+}
+
+.hero .membership-form label {
+    width: 25%;
+}
+
+.membership-form {
+    display: flex;
+    justify-content: center;
+}
+
+.hero .membership-form {
+    gap: 8px;
+}
+
+.membership-form label {
+    font-size: 0;
+}
+
+.membership-form input,
+.membership-form button {
+    box-sizing: border-box;
+    height: 72px;
+}
+
+.membership-form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #777;
+    border-radius: 4px;
+    background-color: #111;
+    color: #fff;
+}
+
+.hero .membership-form input {
+    font-size: 16px;
+}
+
+.membership-form button {
+    border: 0;
+}
+
+.hero .membership-form button {
+    width: 228px;
+    padding: 0 20px;
+    font-size: 22px;
+}
+
+.hero .membership-form button span {
+    font-size: 24px;
+    line-height: 24px;
+}
+
+.membership-form button span {
+    margin-left: 8px;
+}
+
+.hero hr {
+    position: absolute;
+    top: 843px;
+    left: -1%;
+    box-sizing: border-box;
+    width: 102%;
+    height: 100px;
+    margin: 0;
+    border: 3px solid transparent;
+    border-bottom-color: #000;
+    border-radius: 50% 50% 0 0 / 50% 50% 0 0;
+    background: radial-gradient(ellipse 65% 100% at 50% 0, rgba(23, 39, 100, 0.68) 0%, rgba(18, 30, 78, 0.38) 46%, transparent 100%), linear-gradient(to bottom, #141a35 0%, #0b1021 52%, #000 100%);
+}
+
+.hero hr::before {
+    position: absolute;
+    inset: 0;
+    border: 3px solid transparent;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #8f1b5b 0%, #d81b60 30%, #e50914 50%, #d81b60 70%, #8f1b5b 100%) border-box;
+    mask: linear-gradient(#000 0 0) padding-box, linear-gradient(#000 0 0);
+    mask-composite: exclude;
+    clip-path: inset(0 0 46% 0);
+    content: "";
+    pointer-events: none;
+}
+
+.trending {
+    width: 80.5%;
+    margin: 0 auto;
+    padding: 22px 0 0;
+}
+
+.trending>h2 {
+    margin: 5px 0 15px;
+    font-size: 29px;
+    line-height: 1.2;
+}
+
+.trending-filters {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.trending-filters label {
+    font-size: 0;
+}
+
+.trending-filters select {
+    margin: 0 15px 15px 0;
+    width: 150px;
+    padding: 0 34px 0 10px;
+    border-color: #555;
+    font-size: 20px;
+}
+
+.trending-titles {
+    position: relative;
+    width: 96.5%;
+}
+
+.title-list {
+    display: flex;
+    margin: 0;
+    padding: 0 0 14px;
+    list-style: none;
+}
+
+.title-list li {
+    position: relative;
+    flex: 0 0 20%;
+}
+
+.title-list img {
+    display: block;
+    width: 78%;
+    margin-left: 9.75%;
+    border-radius: 4px;
+}
+
+.title-list span {
+    position: absolute;
+    bottom: 25px;
+    left: 0;
+    z-index: 1;
+    color: #000;
+    font-size: clamp(44px, 5.52vw, 105px);
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -6px;
+    -webkit-text-stroke: 3px rgba(201, 190, 190, 0.897);
+}
+
+.scroll-cue {
+    position: absolute;
+    top: 50%;
+    right: -36px;
+    display: flex;
+    width: 30px;
+    align-items: center;
+    justify-content: center;
+    height: 150px;
+    transform: translateY(-50%);
+    border-radius: 8px;
+    background-color: #1b1b1b;
+    color: #bbb;
+    font-size: 33px;
+    pointer-events: none;
+}
+
+.reasons {
+    width: 80%;
+    margin: 6px auto 0;
+    padding-bottom: 28px;
+}
+
+.reasons>h2 {
+    margin: 50px 0 25px;
+    font-size: 29px;
+    line-height: 18px;
+}
+
+.reasons ul {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.reasons li {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    min-height: 310px;
+    padding: 18px 11px 12px;
+    border-radius: 12px;
+    background: linear-gradient(149deg, #292b52, #21101f);
+}
+
+.reasons img {
+    width: 100px;
+    height: 100px;
+    margin-top: auto;
+    align-self: flex-end;
+    object-fit: contain;
+}
+
+.reasons h3 {
+    margin: 10px 6px 10px;
+    font-size: 29px;
+    line-height: 35px;
+}
+
+.reasons p {
+    margin: 6px;
+    color: #d4d4dd;
+    font-size: 22px;
+    line-height: 27px;
+}
+
+.frequently-asked-questions,
+.closing-signup,
+.site-footer {
+    width: 80.5%;
+    margin-inline: auto;
+}
+
+.frequently-asked-questions {
+    margin-top: 20px;
+    padding-bottom: 52px;
+}
+
+.frequently-asked-questions>h2 {
+    margin: 45px 0 25px;
+    font-size: 29px;
+    line-height: 18px;
+}
+
+.frequently-asked-questions ul {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.frequently-asked-questions li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    height: 70px;
+    padding: 0 16px;
+    background-color: #2d2d2d;
+    font-size: 27px;
+}
+
+.frequently-asked-questions li>span:last-child {
+    font-size: 33px;
+    line-height: 1;
+}
+
+.closing-signup {
+    padding-bottom: 32px;
+    text-align: center;
+}
+
+.closing-signup .membership-prompt {
+    margin-bottom: 21px;
+}
+
+.closing-signup .membership-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    max-width: 1000px;
+    gap: 10px;
+    margin-inline: auto;
+}
+
+.closing-signup .membership-form input {
+    margin: 0;
+    padding: 10px 20px;
+    font-size: 20px;
+}
+
+.closing-signup .membership-form button {
+    width: 272px;
+    padding: 0 30px;
+    font-size: 30px;
+}
+
+.closing-signup .membership-form button span {
+    font-size: inherit;
+    line-height: 1;
+}
+
+.site-footer {
+    padding: 20px 0 40px;
+    color: #b3b3b3;
+    font-size: 19px;
+}
+
+.site-footer>p:first-child {
+    margin: 0 0 24px;
+}
+
+.site-footer nav {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.site-footer ul {
+    margin-bottom: 35px;
+    padding: 0;
+    list-style: none;
+    line-height: 30px;
+}
+
+.site-footer li {
+    margin-bottom: 8px;
+}
+
+.site-footer a {
+    color: inherit;
+}
+
+.site-footer label {
+    display: inline-block;
+    margin: 20px 0 16px;
+}
+
+.site-footer select {
+    padding: 8px 26px 8px 34px;
+    font-size: 18px;
+    width: 150px;
+}
+
+.site-footer>p:last-child {
+    margin-top: 25px;
+    font-size: 16px;
+}
+
+@media (min-width: 1024px) and (max-width: 1279.98px) {
+    .title-list span {
+        bottom: 12px;
+        letter-spacing: -3px;
+        -webkit-text-stroke-width: 2px;
+    }
+
+    .scroll-cue {
+        height: 100px;
+    }
+
+    .reasons ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .reasons li {
+        min-height: 220px;
+    }
+
+    .reasons h3 {
+        font-size: 24px;
+        line-height: 1.25;
+    }
+
+    .reasons p {
+        font-size: 18px;
+        line-height: 1.45;
+    }
+
+    .reasons img {
+        width: 76px;
+        height: 76px;
+    }
+
+    .closing-signup .membership-form input,
+    .closing-signup .membership-form button {
+        height: 56px;
+        font-size: 18px;
+    }
+
+    .closing-signup .membership-form button {
+        width: auto;
+        padding-inline: 20px;
+    }
+
+    .site-footer {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 1023px) {
+
+    .site-header,
+    .hero h1,
+    .trending,
+    .reasons,
+    .frequently-asked-questions,
+    .closing-signup,
+    .site-footer {
+        width: 92%;
+    }
+
+    .site-header {
+        gap: 8px;
+    }
+
+    .site-header label {
+        margin-right: 10px;
+    }
+
+    .site-header select {
+        width: 116px;
+        font-size: 16px;
+        padding-right: 26px;
+        background-position: right 10px center;
+    }
+
+    .hero {
+        --hero-min-height: clamp(550px, 86vw, 680px);
+        --hero-bottom-padding: 90px;
+        --hero-title-spacing: clamp(88px, 15vw, 146px);
+        --hero-title-size: clamp(32px, 5vw, 48px);
+        --hero-price-size: 21px;
+        --hero-divider-height: 58px;
+        box-sizing: border-box;
+        height: auto;
+        min-height: var(--hero-min-height);
+        padding-bottom: var(--hero-bottom-padding);
+        background-position: center;
+    }
+
+    .hero h1 {
+        margin: var(--hero-title-spacing) auto 16px;
+        font-size: var(--hero-title-size);
+        line-height: 1.16;
+    }
+
+    .hero-price {
+        margin-bottom: 18px;
+        font-size: var(--hero-price-size);
+    }
+
+    .hero .membership-prompt {
+        width: min(92%, 500px);
+        margin: 0 auto 16px;
+    }
+
+    .hero .membership-prompt,
+    .closing-signup .membership-prompt,
+    .reasons p {
+        font-size: 17px;
+        line-height: 1.45;
+    }
+
+    .hero .membership-form {
+        width: min(92%, 460px);
+        margin-inline: auto;
+    }
+
+    .hero .membership-form label {
+        flex: 1;
+        width: auto;
+        min-width: 0;
+    }
+
+    .membership-form input,
+    .membership-form button {
+        height: 54px;
+    }
+
+    .hero .membership-form button,
+    .closing-signup .membership-form button {
+        flex: 0 0 auto;
+        width: auto;
+        padding-inline: 18px;
+        font-size: 18px;
+    }
+
+    .hero hr {
+        top: auto;
+        bottom: -4px;
+        height: var(--hero-divider-height);
+    }
+
+    .trending>h2,
+    .reasons>h2,
+    .frequently-asked-questions>h2,
+    .reasons h3 {
+        font-size: 22px;
+        line-height: 1.25;
+    }
+
+    .trending-filters {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .trending-filters select {
+        width: auto;
+        margin: 0;
+        font-size: 15px;
+    }
+
+    .trending-titles {
+        box-sizing: border-box;
+        width: 100%;
+        padding-right: 32px;
+    }
+
+    .title-list {
+        box-sizing: border-box;
+        gap: 12px;
+        padding: 4px 5px 12px;
+        overflow-x: auto;
+        scrollbar-width: none;
+        scroll-snap-type: x proximity;
+    }
+
+    .title-list li {
+        flex: 0 0 max(100px, calc((100% - 48px) / 5));
+        scroll-snap-align: start;
+    }
+
+    .title-list img {
+        width: 100%;
+        margin: 0;
+    }
+
+    .title-list span {
+        bottom: 9px;
+        left: -3px;
+        letter-spacing: -2px;
+        -webkit-text-stroke-width: 2px;
+    }
+
+    .scroll-cue {
+        right: 0;
+        width: 24px;
+        height: 88px;
+        font-size: 24px;
+    }
+
+    .reasons ul {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .reasons li {
+        min-height: 170px;
+        padding: 14px;
+    }
+
+    .reasons img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .frequently-asked-questions li {
+        height: auto;
+        min-height: 58px;
+        gap: 12px;
+        padding-block: 12px;
+        font-size: 19px;
+    }
+
+    .site-footer {
+        font-size: 16px;
+    }
+
+    .site-footer nav {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin-bottom: 16px;
+    }
+
+    .site-footer ul {
+        margin: 0;
+        line-height: 1.5;
+    }
+
+    .site-footer a {
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        --hero-min-height: 510px;
+        --hero-bottom-padding: 66px;
+        --hero-title-spacing: 68px;
+        --hero-title-size: clamp(26px, 7.5vw, 34px);
+        --hero-price-size: 17px;
+        --hero-divider-height: 44px;
+    }
+
+    .site-header {
+        padding-top: 16px;
+    }
+
+    .site-header label {
+        margin-right: 6px;
+    }
+
+    .site-header select {
+        width: 88px;
+        height: 36px;
+        padding: 6px 15px 6px 24px;
+        font-size: 13px;
+        background-position: right 6px center;
+        background-size: 8px 5px;
+    }
+
+    .site-header .language-icon {
+        left: 6px;
+        width: 13px;
+        height: 13px;
+    }
+
+    .sign-in {
+        width: 66px;
+        height: 36px;
+        font-size: 14px;
+    }
+
+    .hero h1 br {
+        display: none;
+    }
+
+    .membership-form {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .hero .membership-form label {
+        flex: none;
+        width: 100%;
+    }
+
+    .closing-signup .membership-form {
+        grid-template-columns: minmax(0, 1fr);
+        justify-items: center;
+    }
+
+    .closing-signup .membership-form label {
+        width: 100%;
+    }
+
+    .closing-signup .membership-form input {
+        font-size: 16px;
+    }
+}

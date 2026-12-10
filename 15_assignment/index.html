@@ -1,163 +1,160 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Discover featured open-source projects, collections, and developers in this GitHub Explore study project.">
-        <title>Explore Open Source | GitHub Explore Study</title>
-        <link rel="stylesheet" href="styles.css">
-    </head>
-    <body>
-        <header class="site-header">
-            <a href="https://github.com/">
-                <img src="github-assets/icons/svg-github-header-logo.png" alt="GitHub home">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore featured open-source games, collections, and trending developers.">
+    <title>Explore GitHub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-content">
+            <a href="#">
+                <img src="assets/icons/svg-github-header-logo.png" alt="GitHub home" width="32" height="32">
             </a>
-            <nav class="site-navigation" aria-label="GitHub">
+
+            <nav class="site-navigation" aria-label="Primary">
                 <ul>
-                    <li><a href="https://github.com/features">Product</a></li>
-                    <li><a href="https://github.com/solutions">Solutions</a></li>
-                    <li><a href="https://github.com/resources">Resources</a></li>
-                    <li><a href="https://github.com/open-source">Open Source</a></li>
-                    <li><a href="https://github.com/enterprise">Enterprise</a></li>
-                    <li><a href="https://github.com/pricing">Pricing</a></li>
+                    <li><a href="#">Product <img src="assets/icons/svg-arrow.png" alt=""></a></li>
+                    <li><a href="#">Solutions <img src="assets/icons/svg-arrow.png" alt=""></a></li>
+                    <li><a href="#">Resources <img src="assets/icons/svg-arrow.png" alt=""></a></li>
+                    <li><a href="#">Open Source <img src="assets/icons/svg-arrow.png" alt=""></a></li>
+                    <li><a href="#">Enterprise <img src="assets/icons/svg-arrow.png" alt=""></a></li>
+                    <li><a href="#">Pricing</a></li>
                 </ul>
             </nav>
-            <form class="site-search" action="https://github.com/search" method="get" role="search">
-                <label for="project-query">Search GitHub</label>
-                <input id="project-query" name="q" type="search" placeholder="Search or jump to…" required>
-                <button type="submit">
-                    <img src="github-assets/icons/svg-search-icon.png" alt="">
-                    Search
-                </button>
-            </form>
-            <nav class="account-links" aria-label="Account">
-                <ul>
-                    <li><a href="https://github.com/login">Sign in</a></li>
-                    <li><a href="https://github.com/signup">Sign up</a></li>
-                </ul>
-            </nav>
-        </header>
 
-        <nav class="explore-navigation" aria-label="Explore">
-            <ul>
-                <li><a href="index.html" aria-current="page">Explore</a></li>
-                <li><a href="https://github.com/topics">Topics</a></li>
-                <li><a href="https://github.com/trending">Trending</a></li>
-                <li><a href="https://github.com/collections">Collections</a></li>
-                <li><a href="https://github.com/events">Events</a></li>
-                <li><a href="https://github.com/sponsors">GitHub Sponsors</a></li>
-            </ul>
-        </nav>
+            <div class="header-actions">
+                <form class="search-box" role="search" action="https://github.com/search" method="get">
+                    <img src="assets/icons/svg-search-icon.png" alt="" width="16" height="16">
+                    <input type="text" name="q" placeholder="Search or jump to..." aria-label="Search GitHub"
+                        enterkeyhint="search">
+                    <img src="assets/icons/svg-search-slash.png" alt="" width="22" height="20">
+                </form>
+                <a href="#" class="sign-in">Sign in</a>
+                <a href="#" class="signup-link">Sign up</a>
+            </div>
+        </div>
+    </header>
 
-        <main class="explore-content">
-            <section class="featured-content" aria-labelledby="featured-heading">
-                <h1 id="featured-heading">Explore open source on GitHub</h1>
+    <nav class="explore-tabs" aria-label="Explore sections">
+        <ul>
+            <li><a href="#" aria-current="page">Explore</a></li>
+            <li><a href="#">Topics</a></li>
+            <li><a href="#">Trending</a></li>
+            <li><a href="#">Collections</a></li>
+            <li><a href="#">Events</a></li>
+            <li><a href="#">GitHub Sponsors</a></li>
+        </ul>
+    </nav>
 
-                <article class="feature-card">
-                    <img class="feature-image" src="github-assets/game-off-2024.png" alt="Game Off arcade cabinet illustration">
-                    <div class="feature-summary">
-                        <p class="feature-source">
-                            <img src="github-assets/icons/svg-github-post-logo.png" alt="">
-                            Game Bytes
-                        </p>
-                        <h2>
-                            <a href="https://github.blog/open-source/game-off-2024-winners/">Top-rated games from Game Off 2024</a>
-                        </h2>
-                        <p>
-                            GitHub's annual game jam drew more than 500 submissions inspired by the theme of secrets.
-                            Discover the winning games and see how their creators turned that theme into puzzles,
-                            stories, and unexpected mechanics.
-                        </p>
-                    </div>
-                </article>
+    <main class="explore-content">
+        <section class="popular" aria-labelledby="popular-title">
+            <h1 id="popular-title">Here's what's popular on GitHub today...</h1>
 
-                <article class="feature-card">
-                    <div class="feature-summary">
-                        <p class="feature-source">
-                            <img src="github-assets/icons/svg-github-post-logo.png" alt="">
-                            Collection recommended by GitHub
-                        </p>
-                        <div class="collection-preview">
-                            <span class="collection-symbol" aria-hidden="true">#</span>
-                            <div>
-                                <h2><a href="https://github.com/collections/game-engines">Game Engines</a></h2>
-                                <p>Explore frameworks for building games on different platforms.</p>
-                            </div>
+            <article class="card featured-card">
+                <img src="assets/game-off-2024.png" alt="GitHub Game Off arcade logo" class="featured-img">
+                <div class="card-body">
+                    <p class="source">
+                        <img src="assets/icons/svg-github-post-logo.png" alt="" width="16" height="16">
+                        <span>Game Bytes</span>
+                    </p>
+                    <h2 class="card-title"><a href="#">Top-rated games from Game Off 2024</a></h2>
+                    <p class="card-text">Another year, another incredible GitHub Game Off—and this one was
+                        secrets-ational! With over 500 submissions, participants turned the theme of “secrets” into an
+                        extraordinary showcase of creativity, humor, and mind-boggling mechanics. Play the top-rated
+                        games now!</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-body">
+                    <p class="source">
+                        <img src="assets/icons/svg-github-post-logo.png" alt="" width="16" height="16">
+                        <span>Collection recommended by GitHub</span>
+                    </p>
+                    <div class="collection-preview">
+                        <div class="collection-symbol" aria-hidden="true">#</div>
+                        <div class="collection-info">
+                            <h2 class="card-title"><a href="#">Game Engines</a></h2>
+                            <p class="card-text">Frameworks for building games across multiple platforms.</p>
+                            <a href="#" class="more-link">See the 57 items in this collection
+                                <img src="assets/icons/svg-arrow.png" alt=""></a>
                         </div>
                     </div>
-                </article>
-            </section>
+                </div>
+            </article>
+        </section>
 
-            <aside class="trending-developers" aria-labelledby="trending-heading">
-                <h2 id="trending-heading">
-                    <img src="github-assets/icons/svg-trending.png" alt="">
+        <aside aria-labelledby="devs-title">
+            <div class="card">
+                <h2 id="devs-title" class="dev-heading">
+                    <img src="assets/icons/svg-trending.png" alt="" width="16" height="16">
                     Trending developers
                 </h2>
-                <ul class="developer-list">
-                    <li>
-                        <img class="developer-avatar" src="github-assets/syssi-user.jfif" alt="">
-                        <div>
-                            <h3><a href="https://github.com/syssi">Sebastian Muszynski</a></h3>
-                            <p>syssi</p>
-                            <a class="repository-link" href="https://github.com/syssi/esphome-jk-bms">
-                                <img src="github-assets/icons/svg-repository.png" alt="">
-                                esphome-jk-bms
-                            </a>
-                        </div>
-                    </li>
-                    <li>
-                        <img class="developer-avatar" src="github-assets/ericlbuehler-user.jfif" alt="">
-                        <div>
-                            <h3><a href="https://github.com/EricLBuehler">Eric Buehler</a></h3>
-                            <p>EricLBuehler</p>
-                            <a class="repository-link" href="https://github.com/EricLBuehler/mistral.rs">
-                                <img src="github-assets/icons/svg-repository.png" alt="">
-                                mistral.rs
-                            </a>
-                        </div>
-                    </li>
-                    <li>
-                        <img class="developer-avatar" src="github-assets/bghira-user.jfif" alt="">
-                        <div>
-                            <h3><a href="https://github.com/bghira">Bagheera</a></h3>
-                            <p>bghira</p>
-                            <a class="repository-link" href="https://github.com/bghira/SimpleTuner">
-                                <img src="github-assets/icons/svg-repository.png" alt="">
-                                SimpleTuner
-                            </a>
-                        </div>
-                    </li>
-                    <li>
-                        <img class="developer-avatar" src="github-assets/randombit-user.png" alt="">
-                        <div>
-                            <h3><a href="https://github.com/randombit">Jack Lloyd</a></h3>
-                            <p>randombit</p>
-                            <a class="repository-link" href="https://github.com/randombit/botan">
-                                <img src="github-assets/icons/svg-repository.png" alt="">
-                                botan
-                            </a>
-                        </div>
-                    </li>
-                </ul>
-                <a class="trending-link" href="https://github.com/trending/developers">See more trending developers</a>
-            </aside>
-        </main>
 
-        <footer class="site-footer">
-            <p>
-                <img src="github-assets/icons/svg-github-logo-footer.png" alt="">
-                GitHub Explore study project
-            </p>
-            <nav aria-label="GitHub resources">
-                <ul>
-                    <li><a href="https://docs.github.com/site-policy/github-terms/github-terms-of-service">Terms</a></li>
-                    <li><a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Privacy</a></li>
-                    <li><a href="https://github.com/security">Security</a></li>
-                    <li><a href="https://www.githubstatus.com/">Status</a></li>
-                    <li><a href="https://docs.github.com/">Docs</a></li>
-                    <li><a href="https://support.github.com/">Contact</a></li>
+                <ul class="dev-list">
+                    <li>
+                        <img src="assets/syssi-user.jfif" alt="" class="avatar" width="54" height="54">
+                        <div class="dev-info">
+                            <a href="#" class="dev-name">Sebastian Muszynski</a>
+                            <span class="dev-handle">syssi</span>
+                            <span class="dev-repo"><img src="assets/icons/svg-repository.png" alt="" width="16"
+                                    height="16">esphome-jk-bms</span>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="assets/ericlbuehler-user.jfif" alt="" class="avatar" width="54" height="54">
+                        <div class="dev-info">
+                            <a href="#" class="dev-name">Eric Buehler</a>
+                            <span class="dev-handle">EricLBuehler</span>
+                            <span class="dev-repo"><img src="assets/icons/svg-repository.png" alt="" width="16"
+                                    height="16">mistral.rs</span>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="assets/bghira-user.jfif" alt="" class="avatar" width="54" height="54">
+                        <div class="dev-info">
+                            <a href="#" class="dev-name">Bagheera</a>
+                            <span class="dev-handle">bghira</span>
+                            <span class="dev-repo"><img src="assets/icons/svg-repository.png" alt="" width="16"
+                                    height="16">SimpleTuner</span>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="assets/randombit-user.png" alt="" class="avatar" width="54" height="54">
+                        <div class="dev-info">
+                            <a href="#" class="dev-name">Jack Lloyd</a>
+                            <span class="dev-handle">randombit</span>
+                            <span class="dev-repo"><img src="assets/icons/svg-repository.png" alt="" width="16"
+                                    height="16">botan</span>
+                        </div>
+                    </li>
                 </ul>
-            </nav>
-        </footer>
-    </body>
+
+                <a href="#" class="more-link dev-more">See more trending developers
+                    <img src="assets/icons/svg-arrow.png" alt=""></a>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <img src="assets/icons/svg-github-logo-footer.png" alt="" width="24" height="24">
+        <ul>
+            <li>&copy; 2025 GitHub, Inc.</li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Security</a></li>
+            <li><a href="#">Status</a></li>
+            <li><a href="#">Docs</a></li>
+            <li><a href="#">Contact</a></li>
+            <li>Manage cookies</li>
+            <li>Do not share my personal information</li>
+        </ul>
+    </footer>
+</body>
+
 </html>

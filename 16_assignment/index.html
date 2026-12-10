@@ -1,83 +1,168 @@
 <!--
 AUTHOR: JERIMIE C. CASUGAY
-12-11-2026 
+12-11-2026
 This took 2 hours to complete.
 -->
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A simple Bootstrap example with navigation, an offset grid, and a contact form.">
-    <title>My Website</title>
+    <title>Bootstrap Portfolio</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 </head>
 
-<body>
-    <header>
-        <nav class="navbar navbar-expand bg-body-tertiary">
-            <div class="container justify-content-start flex-wrap">
-                <a class="navbar-brand" href="#home">My Website</a>
+<body class="bg-black text-white">
+    <header class="border-bottom border-danger">
+        <nav class="navbar navbar-expand">
+            <div class="container flex-wrap">
+                <a class="navbar-brand fw-semibold" href="#home">Jerimie Casugay</a>
                 <ul class="navbar-nav flex-wrap">
-                    <li class="nav-item">
-                        <a class="nav-link active" href="#home">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#about">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contact">Contact</a>
-                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                 </ul>
             </div>
         </nav>
     </header>
 
     <main class="container py-5" id="home">
-        <section class="text-center">
-            <h1 id="welcome-title">Welcome to My Website</h1>
-            <p class="lead mb-0">This is a simple webpage created with Bootstrap!</p>
-        </section>
-
-        <section class="mt-4 pt-3" id="about">
-            <div class="row row-gap-3">
-                <div class="col-md-4">
-                    <p class="bg-body-tertiary border rounded p-3 mb-0">Column 1</p>
+        <section class="row g-4 align-items-center mb-5" id="about">
+            <div class="col-md-7">
+                <h1 class="display-5 fw-bold mb-3" id="about-title">Welcome to my portfolio</h1>
+                <p class="lead">I’m Jerimie Casugay, a fourth-year BSIT student and OJT at Armada Logics.</p>
+                <p class="text-body-secondary">Here are some of the projects I’ve worked on as an IT student.</p>
+                <div class="d-flex flex-wrap gap-2">
+                    <a class="btn btn-danger" href="#projects">View my projects</a>
+                    <a class="btn btn-outline-light" href="#contact">Contact me</a>
                 </div>
-                <div class="col-md-4 offset-md-4">
-                    <p class="bg-body-tertiary border rounded p-3 mb-0">Column 2 (Offset)</p>
-                </div>
+            </div>
+            <div class="col-md-4 offset-md-1 text-center">
+                <img class="img-fluid rounded-circle border border-3 border-danger" src="images/me-img.png"
+                    alt="A portrait of Myself" width="220" height="220">
             </div>
         </section>
 
-        <section class="mt-5" id="contact">
-            <h2 class="text-center mb-4" id="contact-title">Contact Us</h2>
-            <div class="row justify-content-center">
-                <form class="col-md-6" action="#contact" method="get">
-                    <p class="visually-hidden" id="contact-note">This example form does not send your details.</p>
+        <section class="mb-5" id="projects">
+            <h2 class="mb-3" id="projects-title">My projects</h2>
+            <div class="table-responsive rounded border">
+                <table class="table table-striped align-middle mb-0">
+                    <thead>
+                        <tr>
+                            <th class="bg-danger text-white" scope="col">Project</th>
+                            <th class="bg-danger text-white" scope="col">Description</th>
+                            <th class="bg-danger text-white" scope="col">Year</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">OptiPonics</th>
+                            <td>An IoT-driven aquaponics system with real-time analytics.</td>
+                            <td>2026</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">PestDex</th>
+                            <td>A centralized system for fall armyworm information and pest management.</td>
+                            <td>2026</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">LokalRPG</th>
+                            <td>A gamified job-matching platform for short-term workers.</td>
+                            <td>2025</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="row g-4" id="contact">
+            <div class="col-md-4">
+                <h2 id="contact-title">Contact me</h2>
+                <p class="text-body-secondary" id="contact-note">To reach me, use one of the links below.</p>
+                <ul class="list-unstyled d-flex flex-wrap gap-3 mb-0">
+                    <li>
+                        <a href="https://www.facebook.com/akiyaa05">
+                            <img src="images/facebook-icon.png" alt="An icon for the Facebook logo" width="28"
+                                height="28">
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/akiaa08">
+                            <img src="images/github-icon.png" alt="An icon for the GitHub logo" width="28" height="28">
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.linkedin.com/in/jerimie-casugay-72986b41b">
+                            <img src="images/linkedin-icon.png" alt="An icon for the LinkedIn logo" width="28"
+                                height="28">
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="col-md-7 offset-md-1">
+                <form class="bg-danger-subtle border border-danger rounded p-3" action="#contact" method="get">
                     <div class="form-group mb-3">
-                        <label class="form-label" for="contact-name">Name</label>
-                        <input class="form-control" id="contact-name" type="text" placeholder="Enter your name"
-                            autocomplete="name" required>
+                        <label class="form-label" for="contact-name">Full name</label>
+                        <input class="form-control" id="contact-name" type="text" autocomplete="name" required>
                     </div>
                     <div class="form-group mb-3">
-                        <label class="form-label" for="contact-email">Email</label>
-                        <input class="form-control" id="contact-email" type="email" placeholder="Enter your email"
-                            autocomplete="email" required>
+                        <label class="form-label" for="contact-email">Email address</label>
+                        <input class="form-control" id="contact-email" type="email" autocomplete="email" required>
                     </div>
+                    <fieldset class="mb-3">
+                        <legend class="fs-6">How did you hear about this portfolio?</legend>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" id="source-friend" name="source"
+                                value="friend">
+                            <label class="form-check-label" for="source-friend">Friend</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" id="source-social" name="source"
+                                value="social">
+                            <label class="form-check-label" for="source-social">Social media</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" id="source-search" name="source"
+                                value="search">
+                            <label class="form-check-label" for="source-search">Search engine</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" id="source-other" name="source" value="other">
+                            <label class="form-check-label" for="source-other">Other</label>
+                        </div>
+                    </fieldset>
+                    <fieldset class="mb-3">
+                        <legend class="fs-6">Skills and interests</legend>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="checkbox" id="interest-data">
+                            <label class="form-check-label" for="interest-data">Data analytics</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="checkbox" id="interest-security">
+                            <label class="form-check-label" for="interest-security">Cybersecurity</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="checkbox" id="interest-programming">
+                            <label class="form-check-label" for="interest-programming">Basic programming</label>
+                        </div>
+                    </fieldset>
                     <div class="form-group mb-3">
                         <label class="form-label" for="contact-message">Message</label>
-                        <textarea class="form-control" id="contact-message" rows="3" placeholder="Write your message"
-                            required></textarea>
+                        <textarea class="form-control" id="contact-message" rows="4" required></textarea>
                     </div>
-                    <button class="btn btn-primary" type="submit">Submit</button>
-                    <button class="btn btn-success" type="reset">Reset</button>
+                    <button class="btn btn-primary bg-danger border-danger" type="submit">Submit</button>
+                    <button class="btn btn-success bg-dark border-light" type="reset">Reset</button>
                 </form>
             </div>
         </section>
     </main>
+
+    <footer class="border-top border-danger py-3 text-center">
+        <p class="container text-body-secondary mb-0">&copy; 2026 Jerimie C. Casugay</p>
+    </footer>
 </body>
 
 </html>
